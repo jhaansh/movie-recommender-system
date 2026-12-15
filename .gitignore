@@ -1,0 +1,4 @@
+.streamlit/
+.idea/
+__pycache__/
+*.pkl
